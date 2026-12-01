@@ -1,9 +1,1 @@
-(Install this update for more information)
-
-- Added colored lighting in Halloween and Christmas themes
-- Added spiders in the Spider Cellar
-- Added in-game options
-- Added bats in the Halloween theme
-- Fixed skeleton and santa AI
-- Added skeleton and santa step sounds
-- Fixed some issues
+Install this update to see the changelog.
